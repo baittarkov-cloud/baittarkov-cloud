@@ -30,6 +30,7 @@
 - Building Neural Vortex for real clinics in Fortaleza
 - Developing WRAITH, the multi-agent pentest engine
 - Testing AI models: image, 3D, video, LLM, audio
+- **14.4 billion tokens processed with Claude Code in 67 days (598 engineering sessions, Sep–Dec 2026)** — I work with AI agents every day, not just once.
 
 ## Contact
 
